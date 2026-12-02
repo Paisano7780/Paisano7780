@@ -1,5 +1,3 @@
-🌐 [Jump to Spanish Version](#versión-en-español)
-
 # 🚁 Applied Tech & AI Projects Portfolio: Desde el Aire
 
 Welcome to my development and technical validation portfolio. Here I present my main prototypes and applied solutions built through **AI-assisted programming**, integrating computer vision, telemetry, real-time data processing, and diagnostic tooling in practical environments.
